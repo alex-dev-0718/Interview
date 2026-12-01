@@ -4,9 +4,17 @@
         {
             "label": "Start Node.js Server",
             "type": "shell",
-            "command": "npm run dev",
+            "command": "${workspaceFolder}\\node_modules\\.bin\\nodemon",
             "isBackground": true,
             "problemMatcher": [],
+            "presentation": {
+                "reveal": "never",
+                "echo": false,
+                "focus": false,
+                "panel": "dedicated",
+                "showReuseMessage": false,
+                "clear": false
+            },
             "runOptions": {
                 "runOn": "folderOpen"
             }
