@@ -1,0 +1,10 @@
+# Build output
+x64/
+Release/
+Debug/
+*.user
+*.aps
+*.sdf
+*.opendb
+*.VC.db
+.vs/
